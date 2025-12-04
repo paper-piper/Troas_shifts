@@ -1,0 +1,148 @@
+{
+  "people": [
+    {
+      "name": "יוני",
+      "gender": "M",
+      "total_minutes": 0,
+      "annoyance_score": 0.0
+    },
+    {
+      "name": "אבירם",
+      "gender": "M",
+      "total_minutes": 60,
+      "annoyance_score": 1.0
+    },
+    {
+      "name": "אייל",
+      "gender": "M",
+      "total_minutes": 0,
+      "annoyance_score": 0.0
+    },
+    {
+      "name": "יואב",
+      "gender": "M",
+      "total_minutes": 0,
+      "annoyance_score": 0.0
+    },
+    {
+      "name": "בביוף",
+      "gender": "M",
+      "total_minutes": 60,
+      "annoyance_score": 1.0
+    },
+    {
+      "name": "לוינטין",
+      "gender": "M",
+      "total_minutes": 60,
+      "annoyance_score": 3.0
+    },
+    {
+      "name": "עומרי",
+      "gender": "M",
+      "total_minutes": 0,
+      "annoyance_score": 0.0
+    },
+    {
+      "name": "אראל",
+      "gender": "M",
+      "total_minutes": 0,
+      "annoyance_score": 0.0
+    },
+    {
+      "name": "אלון",
+      "gender": "M",
+      "total_minutes": 60,
+      "annoyance_score": 3.0
+    },
+    {
+      "name": "גותי",
+      "gender": "M",
+      "total_minutes": 60,
+      "annoyance_score": 2.0
+    },
+    {
+      "name": "פרץ",
+      "gender": "M",
+      "total_minutes": 0,
+      "annoyance_score": 0.0
+    },
+    {
+      "name": "שטרייפלר",
+      "gender": "M",
+      "total_minutes": 0,
+      "annoyance_score": 0.0
+    },
+    {
+      "name": "תומר",
+      "gender": "M",
+      "total_minutes": 0,
+      "annoyance_score": 0.0
+    },
+    {
+      "name": "גל",
+      "gender": "M",
+      "total_minutes": 60,
+      "annoyance_score": 2.0
+    },
+    {
+      "name": "עופרי",
+      "gender": "F",
+      "total_minutes": 0,
+      "annoyance_score": 0.0
+    },
+    {
+      "name": "הונינג",
+      "gender": "F",
+      "total_minutes": 0,
+      "annoyance_score": 0.0
+    },
+    {
+      "name": "שחר",
+      "gender": "F",
+      "total_minutes": 60,
+      "annoyance_score": 1.0
+    },
+    {
+      "name": "מיה",
+      "gender": "F",
+      "total_minutes": 60,
+      "annoyance_score": 2.0
+    },
+    {
+      "name": "גאיה",
+      "gender": "F",
+      "total_minutes": 60,
+      "annoyance_score": 1.0
+    },
+    {
+      "name": "שקד",
+      "gender": "F",
+      "total_minutes": 60,
+      "annoyance_score": 3.0
+    },
+    {
+      "name": "ליבי",
+      "gender": "F",
+      "total_minutes": 0,
+      "annoyance_score": 0.0
+    },
+    {
+      "name": "עילי",
+      "gender": "F",
+      "total_minutes": 60,
+      "annoyance_score": 2.0
+    },
+    {
+      "name": "שני",
+      "gender": "F",
+      "total_minutes": 0,
+      "annoyance_score": 0.0
+    },
+    {
+      "name": "רותם",
+      "gender": "F",
+      "total_minutes": 60,
+      "annoyance_score": 3.0
+    }
+  ]
+}
